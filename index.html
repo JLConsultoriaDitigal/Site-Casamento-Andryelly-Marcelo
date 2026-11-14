@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Faz o site se adaptar corretamente a celulares, tablets e computadores. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#718264">
+  <meta name="description" content="Celebre conosco o casamento de Andryelly e Marcelo, em 26 de dezembro de 2026.">
+  <!-- Favicon: logotipo verde do casal exibido na aba do navegador. -->
+  <link rel="icon" type="image/jpeg" href="assets/logo-verde.jpeg">
+  <title>Andryelly & Marcelo | Nosso Casamento</title>
+
+  <!-- Fontes elegantes: uma serifada para títulos e outra simples para textos. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Arquivo de estilos do site. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barra de navegação fixa; os links levam às seções da própria página. -->
+  <header class="site-header" id="topo">
+    <a class="brand" href="#inicio" aria-label="Ir para o início">
+      <img src="assets/logo-verde.jpeg" alt="Monograma Andryelly e Marcelo" class="brand-logo">
+      <span>ANDRYELLY <i>&</i> MARCELO</span>
+    </a>
+
+    <!-- Botão do menu para telas pequenas. -->
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+      <a href="#historia">Nossa história</a>
+      <a href="#fe">Nossa fé</a>
+      <a href="#convite">O grande dia</a>
+      <a href="#presentes">Presentes</a>
+      <a class="nav-confirm" href="#confirmacao">Confirmar presença</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Inicio: foto do casal à direita e texto à esquerda em telas grandes. -->
+    <section class="hero section" id="inicio">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="tiny-leaf">✳</span> UM NOVO CAPÍTULO COMEÇA</p>
+        <h1>O amor nos trouxe<br><em>até aqui.</em></h1>
+        <div class="fine-line"></div>
+        <p class="hero-intro">Com a bênção de Deus e cercados por quem amamos, vamos dizer “sim” para uma vida inteira juntos.</p>
+        <p class="couple-names">Andryelly <span>&</span> Marcelo</p>
+        <p class="hero-date">26 DE DEZEMBRO DE 2026 <b>·</b> 15H30</p>
+        <a class="button button-dark" href="#convite">Conheça os detalhes <span>↗</span></a>
+      </div>
+      <div class="hero-photo-wrap reveal">
+        <img class="hero-photo" src="assets/casal-principal.jpeg" alt="Andryelly e Marcelo juntos em uma lembrança especial">
+        <div class="photo-caption"><span>Uma história escrita com amor</span><span>26 · 12 · 2026</span></div>
+        <div class="hero-stamp" aria-hidden="true">A <span>&</span> M</div>
+      </div>
+      <a class="scroll-cue" href="#historia" aria-label="Rolar para nossa história">ROLE PARA DESCOBRIR <span>↓</span></a>
+    </section>
+
+    <!-- Pequeno trecho de boas-vindas para criar uma transição visual. -->
+    <section class="welcome section reveal">
+      <p class="eyebrow">COM O CORAÇÃO CHEIO DE GRATIDÃO</p>
+      <h2>Uma promessa, duas histórias<br>e uma vida inteira <em>pela frente.</em></h2>
+      <p>Preparamos este cantinho para compartilhar um pouco da nossa caminhada e todos os detalhes do dia em que nossas histórias se tornarão uma só.</p>
+      <span class="flourish">✳</span>
+    </section>
+
+    <!-- HISTÓRIA: texto e imagens individuais do casal. -->
+    <section class="story section" id="historia">
+      <div class="section-heading reveal">
+        <p class="eyebrow">CAPÍTULO UM</p>
+        <h2>Antes de <em>nós…</em></h2>
+        <p>Deus já preparava os caminhos, mesmo quando ainda não sabíamos.</p>
+      </div>
+
+      <article class="story-card story-bride reveal">
+        <div class="story-image">
+          <img src="assets/andryelly.jpeg" alt="Retrato de Andryelly">
+          <span class="image-number">ELA</span>
+        </div>
+        <div class="story-text">
+          <p class="eyebrow">A NOIVA</p>
+          <h3>Andryelly</h3>
+          <p>Eu sempre acreditei que os encontros mais importantes da vida não acontecem por acaso. Mas não imaginava que Deus estava preparando, em silêncio, alguém que faria meu coração encontrar casa.</p>
+          <span class="signature">Com amor, Andryelly</span>
+        </div>
+      </article>
+
+      <article class="story-card story-groom reveal">
+        <div class="story-image">
+          <img src="assets/marcelo.jpg" alt="Retrato de Marcelo">
+          <span class="image-number">ELE</span>
+        </div>
+        <div class="story-text">
+          <p class="eyebrow">O NOIVO</p>
+          <h3>Marcelo</h3>
+          <p>Antes de conhecer a Andryelly, eu seguia minha vida sem imaginar que Deus já estava preparando alguém tão especial para mim. Hoje, olhando para trás, entendo que nosso encontro não foi por acaso. Deus cuidou de cada detalhe, até colocar nossos caminhos no mesmo lugar.</p>
+          <p>Eu só não sabia que, quando ela chegasse, encontraria nela minha parceira, meu amor e meu lar.</p>
+          <span class="signature">Com amor, Marcelo</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- GALERIA: usa as fotos enviadas pelo casal. -->
+    <section class="gallery section" id="galeria">
+      <div class="section-heading reveal">
+        <p class="eyebrow">CAPÍTULO DOIS</p>
+        <h2>Então, Deus <em>nos apresentou.</em></h2>
+        <p>E a vida ganhou novas cores, novos planos e um sentido ainda mais bonito.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <figure class="gallery-large">
+          <img src="assets/casal-rua.jpeg" alt="Andryelly e Marcelo juntos durante uma viagem">
+          <figcaption>Juntos, em cada caminho.</figcaption>
+        </figure>
+        <figure class="gallery-small">
+          <img src="assets/casal-retrato.jpeg" alt="Um retrato sorridente do casal">
+          <figcaption>Nosso lugar favorito é lado a lado.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FÉ: seção clara, delicada e com versículo bíblico. -->
+    <section class="faith section" id="fe">
+      <div class="faith-photo" role="img" aria-label="Fotografia do casal à beira da água"></div>
+      <div class="faith-content reveal">
+        <p class="eyebrow">CAPÍTULO TRÊS · NOSSA BASE</p>
+        <h2>Deus sempre esteve<br><em>no centro.</em></h2>
+        <div class="fine-line"></div>
+        <p>Antes de sermos dois, fomos colocados nas mãos de Deus.</p>
+        <p>Acreditamos que o amor que nos trouxe até aqui é também um presente de Deus. E é a Ele que entregamos o nosso futuro, pedindo sabedoria para construir um lar onde nunca faltem fé, respeito, cumplicidade e amor.</p>
+        <blockquote>“Assim, eles já não são dois, mas uma só carne. Portanto, o que Deus uniu, ninguém separe.”</blockquote>
+        <span class="verse">MATEUS 19:6</span>
+      </div>
+    </section>
+
+    <!-- CONVITE: informações essenciais do casamento. -->
+    <section class="invitation section" id="convite">
+      <div class="section-heading reveal">
+        <p class="eyebrow">VOCÊ FAZ PARTE DESTA HISTÓRIA</p>
+        <h2>Nosso <em>grande dia</em></h2>
+        <p>Será uma alegria compartilhar esse momento com você.</p>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-top">
+          <img src="assets/logo-verde.jpeg" alt="" class="event-monogram">
+          <p>COM A BÊNÇÃO DE DEUS E DE NOSSAS FAMÍLIAS</p>
+        </div>
+        <div class="event-names">Andryelly <span>&</span> Marcelo</div>
+        <div class="event-date">SÁBADO <span>·</span> 26 DE DEZEMBRO DE 2026</div>
+        <div class="event-divider"></div>
+        <div class="event-details">
+          <div class="detail-item">
+            <span class="detail-icon">◷</span>
+            <h3>Horário</h3>
+            <p>Cerimônia às 15h30</p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">⌖</span>
+            <h3>Local</h3>
+            <p>Fazenda Boa Vista<br>Três Rios · RJ</p>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">♡</span>
+            <h3>Traje</h3>
+            <p>Dress code</p>
+          </div>
+        </div>
+        <p class="family-label">COM CARINHO, NOSSAS FAMÍLIAS</p>
+        <div class="parents">
+          <div><h4>Pais da noiva</h4><p>Rosângela Isabel Abrahão<br>Luiz Cláudio Rodrigues Ferreira</p></div>
+          <div><h4>Pais do noivo</h4><p>Jussara Simas do Espírito Santo Beneteli<br>Paulo Cézar Beneteli</p></div>
+        </div>
+        <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=Fazenda+Boa+Vista+Tr%C3%AAs+Rios+RJ" target="_blank" rel="noopener noreferrer">Como chegar <span>↗</span></a>
+        <p class="map-note">O link abre uma busca pelo local no Google Maps. Confirme o endereço exato da fazenda antes de publicar.</p>
+      </div>
+    </section>
+
+    <!-- LISTA DE PRESENTES: experiências e contribuições para a lua de mel em Cancún.
+         Cada botão abre o WhatsApp com o nome e o valor da experiência selecionada. -->
+    <section class="gifts section" id="presentes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">NOSSA LUA DE MEL</p>
+        <h2>Cancún, <em>México</em></h2>
+        <p class="gift-intro">Experiências para viver a dois</p>
+        <p>Escolhemos Cancún para celebrar o início da nossa vida a dois. Você pode fazer parte dessa viagem nos presenteando com experiências especiais para vivermos juntos.</p>
+      </div>
+
+      <div class="gift-grid">
+        <!-- 01: brinde ao casal -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/01_foto_vertical.jpg" alt="Taças brindando a uma ocasião especial" loading="lazy"><span>01</span></div>
+          <div class="gift-info"><p class="gift-category">EXPERIÊNCIA A DOIS</p><h3>Um brinde ao nosso para sempre</h3><p>Para brindar ao amor, aos nossos sonhos e ao início dessa nova etapa juntos.</p><p class="gift-price">R$ 150</p><a class="button gift-whatsapp" href="#" data-gift="Um brinde ao nosso para sempre" data-price="R$ 150">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 02: café da manhã -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/02_foto_vertical.jpg" alt="Café da manhã servido para duas pessoas" loading="lazy"><span>02</span></div>
+          <div class="gift-info"><p class="gift-category">MOMENTO ESPECIAL</p><h3>Café da manhã especial na lua de mel</h3><p>Um café da manhã delicioso para começar o dia sem pressa, curtindo a companhia um do outro.</p><p class="gift-price">R$ 150</p><a class="button gift-whatsapp" href="#" data-gift="Café da manhã especial na lua de mel" data-price="R$ 150">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 03: passeio por Cancún -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/03_foto_vertical.jpg" alt="Praia de águas azul-turquesa no Caribe" loading="lazy"><span>03</span></div>
+          <div class="gift-info"><p class="gift-category">DESCOBRINDO CANCÚN</p><h3>Um passeio para conhecer as belezas de Cancún</h3><p>Uma contribuição para explorarmos as paisagens paradisíacas desse destino tão especial.</p><p class="gift-price">R$ 200</p><a class="button gift-whatsapp" href="#" data-gift="Um passeio para conhecer as belezas de Cancún" data-price="R$ 200">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 04: snorkel -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/04_foto_vertical.jpg" alt="Experiência de mergulho e snorkel no mar" loading="lazy"><span>04</span></div>
+          <div class="gift-info"><p class="gift-category">AVENTURA NO CARIBE</p><h3>Uma aventura de snorkel no Caribe</h3><p>Para descobrirmos juntos as belezas subaquáticas do mar caribenho e vivermos uma aventura diferente.</p><p class="gift-price">R$ 250</p><a class="button gift-whatsapp" href="#" data-gift="Uma aventura de snorkel no Caribe" data-price="R$ 250">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 05: jantar romântico -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/05_foto_vertical.jpg" alt="Mesa romântica à beira-mar ao pôr do sol" loading="lazy"><span>05</span></div>
+          <div class="gift-info"><p class="gift-category">JANTAR ROMÂNTICO</p><h3>Um jantar romântico à beira-mar</h3><p>Uma noite especial, com boa gastronomia, o som das ondas e a alegria de celebrar nosso amor.</p><p class="gift-price">R$ 300</p><a class="button gift-whatsapp" href="#" data-gift="Um jantar romântico à beira-mar" data-price="R$ 300">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 06: spa -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/06_foto_vertical.jpg" alt="Momento de relaxamento e spa para o casal" loading="lazy"><span>06</span></div>
+          <div class="gift-info"><p class="gift-category">DESCANSO A DOIS</p><h3>Um dia de relaxamento e spa para o casal</h3><p>Um momento de descanso e cuidado a dois depois de toda a emoção dos preparativos do casamento.</p><p class="gift-price">R$ 350</p><a class="button gift-whatsapp" href="#" data-gift="Um dia de relaxamento e spa para o casal" data-price="R$ 350">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 07: catamarã -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/07_foto_vertical.jpg" alt="Passeio de barco em águas cristalinas" loading="lazy"><span>07</span></div>
+          <div class="gift-info"><p class="gift-category">PASSEIO PELO CARIBE</p><h3>Um passeio de catamarã até Isla Mujeres</h3><p>Uma experiência pelo mar azul-turquesa, com paisagens incríveis e momentos que levaremos para sempre.</p><p class="gift-price">R$ 400</p><a class="button gift-whatsapp" href="#" data-gift="Um passeio de catamarã até Isla Mujeres" data-price="R$ 400">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 08: experiência gastronômica -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/08_foto_vertical.jpg" alt="Pratos preparados para uma experiência gastronômica" loading="lazy"><span>08</span></div>
+          <div class="gift-info"><p class="gift-category">SABORES DA VIAGEM</p><h3>Uma experiência gastronômica especial</h3><p>Uma oportunidade de experimentar novos sabores e aproveitar uma noite deliciosa durante a viagem.</p><p class="gift-price">R$ 450</p><a class="button gift-whatsapp" href="#" data-gift="Uma experiência gastronômica especial" data-price="R$ 450">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 09: RosaNegra Cancún -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/09_foto_vertical.jpg" alt="Ambiente elegante de restaurante para jantar" loading="lazy"><span>09</span></div>
+          <div class="gift-info"><p class="gift-category">NOITE ESPECIAL</p><h3>Um jantar inesquecível no RosaNegra Cancún</h3><p>Uma noite em um restaurante conhecido de Cancún, para brindar ao nosso amor em grande estilo.</p><p class="gift-price">R$ 500</p><a class="button gift-whatsapp" href="#" data-gift="Um jantar inesquecível no RosaNegra Cancún" data-price="R$ 500">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 10: beach club -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/10_foto_vertical.jpg" alt="Praia tropical para aproveitar um dia de sol" loading="lazy"><span>10</span></div>
+          <div class="gift-info"><p class="gift-category">DIA DE PRAIA</p><h3>Um dia exclusivo para curtir o Caribe</h3><p>Uma contribuição para aproveitar um beach club, relaxar à beira-mar e curtir o melhor de Cancún.</p><p class="gift-price">R$ 600</p><a class="button gift-whatsapp" href="#" data-gift="Um dia exclusivo para curtir o Caribe" data-price="R$ 600">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 11: experiência premium -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/11_foto_vertical.jpg" alt="Resort tropical com piscina e área de descanso" loading="lazy"><span>11</span></div>
+          <div class="gift-info"><p class="gift-category">EXPERIÊNCIA PREMIUM</p><h3>Uma experiência premium para o casal</h3><p>Um presente para transformar um dos nossos dias de viagem em uma experiência ainda mais especial.</p><p class="gift-price">R$ 800</p><a class="button gift-whatsapp" href="#" data-gift="Uma experiência premium para o casal" data-price="R$ 800">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 12: jantar com surpresa -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/12_foto_vertical.jpg" alt="Jantar especial preparado para uma ocasião romântica" loading="lazy"><span>12</span></div>
+          <div class="gift-info"><p class="gift-category">SURPRESA ROMÂNTICA</p><h3>Um jantar romântico com uma surpresa especial</h3><p>Uma noite preparada para celebrar nossa história, com uma experiência gastronômica e detalhes especiais.</p><p class="gift-price">R$ 1.000</p><a class="button gift-whatsapp" href="#" data-gift="Um jantar romântico com uma surpresa especial" data-price="R$ 1.000">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 13: passeio privativo -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/13_foto_vertical.jpg" alt="Barco navegando pelo mar em um passeio exclusivo" loading="lazy"><span>13</span></div>
+          <div class="gift-info"><p class="gift-category">EXPERIÊNCIA EXCLUSIVA</p><h3>Um passeio privativo pelo mar do Caribe</h3><p>Uma contribuição para vivermos uma experiência exclusiva navegando pelas águas cristalinas de Cancún.</p><p class="gift-price">R$ 1.200</p><a class="button gift-whatsapp" href="#" data-gift="Um passeio privativo pelo mar do Caribe" data-price="R$ 1.200">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 14: noite extraordinária -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/14_foto_vertical.jpg" alt="Hospedagem especial em resort tropical" loading="lazy"><span>14</span></div>
+          <div class="gift-info"><p class="gift-category">NOITE MEMORÁVEL</p><h3>Uma noite extraordinária na nossa lua de mel</h3><p>Uma contribuição para uma experiência de hospedagem ou uma noite memorável durante nossa viagem.</p><p class="gift-price">R$ 2.000</p><a class="button gift-whatsapp" href="#" data-gift="Uma noite extraordinária na nossa lua de mel" data-price="R$ 2.000">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+
+        <!-- 15: presente dos sonhos -->
+        <article class="gift-card reveal">
+          <div class="gift-image"><img src="assets/Fotos_verticais/15_foto_vertical.jpg" alt="Mar azul e ondas suaves em uma praia paradisíaca" loading="lazy"><span>15</span></div>
+          <div class="gift-info"><p class="gift-category">NOSSO SONHO</p><h3>O presente dos nossos sonhos</h3><p>Uma contribuição muito especial para nossa lua de mel, ajudando a transformar nossos sonhos de viagem em lembranças para a vida inteira.</p><p class="gift-price">R$ 3.000</p><a class="button gift-whatsapp" href="#" data-gift="O presente dos nossos sonhos" data-price="R$ 3.000">Presentear pelo WhatsApp <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="gift-footnote">Fotos ilustrativas e valores sugeridos de contribuição. As experiências não representam necessariamente serviços já reservados ou incluídos.</p>
+    </section>
+
+    <!-- CONFIRMAÇÃO: botão para conversar com os noivos pelo WhatsApp. -->
+    <section class="rsvp section" id="confirmacao">
+      <div class="rsvp-decoration" aria-hidden="true">A <span>&</span> M</div>
+      <div class="rsvp-content reveal">
+        <p class="eyebrow">VAMOS CELEBRAR JUNTOS?</p>
+        <h2>Esperamos você<br><em>com muito amor.</em></h2>
+        <p>Para nos ajudar com a organização, confirme sua presença pelo WhatsApp.</p>
+        <!-- WhatsApp dos noivos. - botão no script.js -->
+        <a class="button button-light" id="whatsapp-rsvp" href="#" target="_blank" rel="noopener noreferrer">Confirmar presença <span>↗</span></a>
+        <p class="rsvp-small">26 de dezembro de 2026 · 15h30</p>
+      </div>
+    </section>
+
+    <!-- MENSAGEM FINAL. -->
+    <section class="closing section reveal">
+      <img src="assets/casal-principal.jpeg" alt="Andryelly e Marcelo em um momento especial">
+      <div class="closing-overlay"></div>
+      <div class="closing-text">
+        <p class="eyebrow">ATÉ LÁ…</p>
+        <h2>Você faz parte<br>da nossa <em>história.</em></h2>
+        <p>Se você chegou até aqui, é porque faz parte da nossa história. E não imaginamos viver esse dia sem ter você ao nosso lado.</p>
+        <span>Com amor,</span>
+        <div class="closing-names">Andryelly <i>&</i> Marcelo</div>
+        <p class="closing-date">26 · 12 · 2026</p>
+        <p class="forever">Até lá. E depois, para sempre.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé com espaço para Instagram de cada pessoa. -->
+  <footer class="site-footer">
+    <a href="#inicio" class="footer-brand">A <span>&</span> M</a>
+    <p>Feito com amor para celebrar o nosso sim.</p>
+    <div class="social-links">
+      <!-- Links dos Instagrans do casal. -->
+      <a href="https://www.instagram.com/_andryelly/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Andryelly">Instagram da Andryelly ↗</a>
+      <a href="https://www.instagram.com/marcelo_beneteli/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Marcelo">Instagram do Marcelo ↗</a>
+    </div>
+    <small>ANDRYELLY & MARCELO · 2026</small>
+  </footer>
+
+  <!-- Arquivo JavaScript: menu mobile, animações e link de confirmação. -->
+  <script src="script.js"></script>
+</body>
+</html>
