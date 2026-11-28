@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="600" viewBox="0 0 700 600">
-  <!-- Ilustração neutra temporária para os presentes sem foto cadastrada. -->
-  <rect width="700" height="600" fill="#e8ece3"/>
-  <circle cx="350" cy="250" r="110" fill="#d5ddcd"/>
-  <path d="M260 260 L440 260 L420 390 L280 390 Z" fill="#718264"/>
-  <path d="M260 260 L350 320 L440 260" fill="none" stroke="#fffefa" stroke-width="10"/>
-  <path d="M350 320 L350 390" stroke="#fffefa" stroke-width="10"/>
-  <text x="350" y="475" font-family="Georgia, serif" font-size="25" text-anchor="middle" fill="#4e6046">Foto do presente</text>
-</svg>

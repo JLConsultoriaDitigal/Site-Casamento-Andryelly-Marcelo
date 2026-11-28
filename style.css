@@ -112,7 +112,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 
 /* Seção de fé: fotografia de fundo e painel com texto. */
 .faith { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 0; padding-top: 0; padding-bottom: 0; background: var(--sage-light); }
-.faith-photo { min-height: 680px; background: linear-gradient(#71826412,#71826412), url("assets/casal-principal.jpeg") center 43% / cover no-repeat; }
+.faith-photo { min-height: 680px; background: linear-gradient(#71826412,#71826412), url("assets/foto-casal-3.jpeg") center 43% / cover no-repeat; }
 .faith-content { align-self: center; max-width: 580px; padding: 85px clamp(35px, 7vw, 100px); }
 .faith-content h2 { margin: 14px 0 0; font-size: clamp(2.5rem, 4vw, 4rem); }
 .faith-content > p:not(.eyebrow) { color: #656d5f; font-size: .93rem; }
@@ -187,7 +187,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .closing-date { margin: 20px 0 0; font-size: .72rem !important; font-weight: 700; letter-spacing: .2em; }
 .forever { font-family: var(--serif); font-size: 1.1rem !important; font-style: italic; }
 
-/* Rodapé, com links sociais editáveis. */
+/* Rodapé simples, com links sociais editáveis. */
 .site-footer { display: flex; flex-direction: column; align-items: center; padding: 45px 20px 28px; background: var(--cream); text-align: center; }
 .footer-brand { color: var(--sage-dark); font-family: var(--serif); font-size: 2.2rem; }
 .footer-brand span { color: var(--sage); font-style: italic; }
@@ -273,4 +273,204 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   .gift-info { padding: 13px 11px; }
   .gift-info h3 { font-size: 1.02rem; }
   .gift-info > p:not(.gift-category):not(.gift-price) { font-size: .72rem; }
+}
+
+
+/* =========================================================
+   DRESS CODE — seção de orientações e inspirações de traje.
+   ========================================================= */
+.dress-code { background: var(--cream); }
+.dress-code-card {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 52px);
+  border: 1px solid #e1e5db;
+  background: var(--paper);
+  box-shadow: 0 18px 55px #34452d0a;
+}
+.dress-code-copy h3 {
+  margin: 10px 0 18px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3vw, 2.65rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.dress-code-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.75;
+}
+.dress-code-copy strong { color: var(--sage-dark); }
+.dress-guideline {
+  margin-top: 22px;
+  padding-left: 17px;
+  border-left: 2px solid #aab59d;
+}
+.dress-guideline h4 {
+  margin: 0 0 5px;
+  color: var(--sage-dark);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+.dress-guideline p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.65;
+}
+.dress-code-copy .dress-closing {
+  margin: 25px 0 0;
+  color: var(--sage-dark) !important;
+  font-family: var(--serif);
+  font-size: 1.15rem !important;
+  font-style: italic;
+}
+.dress-code-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 16px;
+}
+.dress-photo { min-width: 0; margin: 0; }
+.dress-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 38vw, 460px);
+  border-radius: 2px;
+  object-fit: cover;
+  object-position: center top;
+  background: var(--sage-light);
+}
+.dress-photo-two { margin-top: 48px; }
+.dress-photo figcaption {
+  margin-top: 10px;
+  color: var(--sage-dark);
+  font-family: var(--serif);
+  font-size: .95rem;
+  font-style: italic;
+  text-align: center;
+}
+
+/* =========================================================
+   PIX — chave copiável e área reservada para o QR Code.
+   ========================================================= */
+.pix-section { background: var(--paper); }
+.pix-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .72fr);
+  gap: clamp(28px, 5vw, 65px);
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(25px, 5vw, 55px);
+  border: 1px solid #e1e5db;
+  background: var(--cream);
+}
+.pix-copy h3 {
+  margin: 10px 0 14px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+.pix-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.7;
+}
+.pix-key-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 18px;
+  border: 1px solid #dce2d5;
+  background: var(--paper);
+}
+.pix-key-label {
+  color: var(--sage);
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+.pix-key-area code {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: var(--sage-dark);
+  font-family: "DM Sans", sans-serif;
+  font-size: .85rem;
+}
+.pix-copy-button { cursor: pointer; }
+.pix-copy-button:disabled { opacity: .55; cursor: not-allowed; }
+.pix-feedback { min-height: 1.2em; margin: 0; color: var(--sage-dark); font-size: .75rem; }
+.pix-qr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.pix-qr {
+  display: block;
+  width: min(100%, 300px);
+  aspect-ratio: 1;
+  padding: 10px;
+  border: 1px solid #dce2d5;
+  background: white;
+  object-fit: contain;
+}
+.pix-qr-wrap p {
+  margin: 0;
+  color: var(--sage);
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .dress-code-card { grid-template-columns: 1fr; }
+  .dress-code-gallery { gap: 12px; }
+  .dress-photo img { height: clamp(260px, 78vw, 390px); }
+  .dress-photo-two { margin-top: 28px; }
+  .pix-card { grid-template-columns: 1fr; }
+  .pix-qr { width: min(72vw, 280px); }
+}
+@media (max-width: 420px) {
+  .dress-code-card { padding: 22px 17px; }
+  .dress-code-gallery { gap: 9px; }
+  .dress-photo img { height: 285px; }
+  .dress-photo figcaption { font-size: .82rem; }
+  .pix-card { padding: 23px 17px; }
+}
+
+
+/* CONVITE FORMAL — endereço da cerimônia religiosa e recepção. */
+.ceremony-note {
+  max-width: 680px;
+  margin: 0 auto 30px;
+  padding: 24px clamp(18px, 4vw, 38px);
+  border-top: 1px solid #d7ddcf;
+  border-bottom: 1px solid #d7ddcf;
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.8;
+  text-align: center;
+}
+.ceremony-note p { margin: 9px 0; }
+.ceremony-note strong { color: var(--sage-dark); font-weight: 700; }
+.ceremony-note .ceremony-invitation {
+  margin-bottom: 14px;
+  color: var(--sage-dark);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-style: italic;
 }
